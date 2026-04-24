@@ -1,0 +1,21 @@
+{
+  "name": "nwa-chess-tutoring",
+  "version": "1.0.0",
+  "description": "NWA Chess Academy website (Bentonville, AR)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:alt": "node server-alt.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "chess",
+    "tutoring",
+    "nwa"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NWA Chess Academy, Bentonville, AR</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="main-navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <button type="button" class="brand" aria-label="NWA Chess Academy, go to home">
+                    <img class="logo" src="logo.png" alt="NWA Chess Academy logo">
+                    <span class="brand-text">NWA Chess Academy</span>
+                </button>
+                <div class="nav-menu nav-tabs" id="mainNavMenu" role="navigation" aria-label="Primary">
+                    <div class="nav-pill-tabs">
+                        <input type="radio" name="main-nav" id="nav-tab-home" class="nav-tab-input" checked data-section="home">
+                        <label class="tab" for="nav-tab-home">Home</label>
+                        <input type="radio" name="main-nav" id="nav-tab-about" class="nav-tab-input" data-section="about">
+                        <label class="tab" for="nav-tab-about">About</label>
+                        <input type="radio" name="main-nav" id="nav-tab-services" class="nav-tab-input" data-section="services">
+                        <label class="tab" for="nav-tab-services">Services</label>
+                        <input type="radio" name="main-nav" id="nav-tab-contact" class="nav-tab-input" data-section="contact">
+                        <label class="tab" for="nav-tab-contact">Contact</label>
+                        <span class="glider" aria-hidden="true"></span>
+                    </div>
+                </div>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-gradient"></div>
+        <div class="hero-pattern"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">Master Your Game</div>
+                    <h1 class="hero-title">Chess Excellence in Bentonville</h1>
+                    <p class="hero-subtitle">Professional instruction for all levels, right here in Bentonville, Arkansas. From beginners to tournament champions.</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-value">35+</div>
+                            <div class="stat-label">Students</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">3+</div>
+                            <div class="stat-label">Years</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">1600+</div>
+                            <div class="stat-label">Top USCF rating</div>
+                        </div>
+                    </div>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary" onclick="scrollToSection('contact')">
+                            <span>Get Started</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                        <button class="btn btn-outline" onclick="scrollToSection('services')">
+                            View Services
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="chess-board">
+                        <div class="board-square"></div>
+                        <div class="board-square"></div>
+                        <div class="board-square"></div>
+                        <div class="board-square"></div>
+                        <div class="board-square"></div>
+                        <div class="board-square"></div>
+                        <div class="board-square"></div>
+                        <div class="board-square"></div>
+                    </div>
+                    <div class="floating-pieces">
+                        <div class="floating-piece piece-1">♔</div>
+                        <div class="floating-piece piece-2">♕</div>
+                        <div class="floating-piece piece-3">♖</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Us</h2>
+                <p class="section-subtitle">NWA Chess Academy, Bentonville's home for serious chess instruction</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M9 14h6M9 18h6"/></svg></div>
+                    <h3 class="feature-title">Expert Instruction</h3>
+                    <p class="feature-text">Years of competitive play and teaching expertise. Tailored approach for each student's learning style.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                    <h3 class="feature-title">Bentonville location</h3>
+                    <p class="feature-text">We teach from one location in Bentonville, with focused instruction and a tight-knit local chess community.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M3 21v-5h5"/></svg></div>
+                    <h3 class="feature-title">Flexible Learning</h3>
+                    <p class="feature-text">In-person and online lessons. Individual sessions, group classes, and tournament prep.</p>
+                </div>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                    <div class="stat-number">35+</div>
+                    <div class="stat-label">Students Taught</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+                    <div class="stat-number">3+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                    <div class="stat-number">1600+</div>
+                    <div class="stat-label">Top USCF rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive instruction for every level</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon-wrapper gradient-1" aria-hidden="true">
+                            <svg class="icon-svg icon-svg--inverse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                        </div>
+                        <h3 class="service-title">Beginner Lessons</h3>
+                    </div>
+                    <p class="service-description">Perfect for those new to chess. Learn fundamentals, piece movement, and basic tactics.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Piece Movement</span>
+                        <span class="feature-tag">Basic Tactics</span>
+                        <span class="feature-tag">Opening Principles</span>
+                        <span class="feature-tag">Endgame Basics</span>
+                    </div>
+                    <button class="service-btn">Learn More →</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon-wrapper gradient-2" aria-hidden="true">
+                            <svg class="icon-svg icon-svg--inverse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                        </div>
+                        <h3 class="service-title">Intermediate Training</h3>
+                    </div>
+                    <p class="service-description">Take your game to the next level with advanced tactics and strategic planning.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Advanced Tactics</span>
+                        <span class="feature-tag">Positional Play</span>
+                        <span class="feature-tag">Opening Theory</span>
+                        <span class="feature-tag">Time Management</span>
+                    </div>
+                    <button class="service-btn">Learn More →</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon-wrapper gradient-3" aria-hidden="true">
+                            <svg class="icon-svg icon-svg--inverse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                        </div>
+                        <h3 class="service-title">Tournament Prep</h3>
+                    </div>
+                    <p class="service-description">Get ready for competitive play with focused training and game analysis.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Opening Repertoire</span>
+                        <span class="feature-tag">Endgame Mastery</span>
+                        <span class="feature-tag">Game Analysis</span>
+                        <span class="feature-tag">Mental Prep</span>
+                    </div>
+                    <button class="service-btn">Learn More →</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon-wrapper gradient-4" aria-hidden="true">
+                            <svg class="icon-svg icon-svg--inverse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3 class="service-title">Group Classes</h3>
+                    </div>
+                    <p class="service-description">Learn alongside peers in small group settings. Great for schools and clubs.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Small Groups</span>
+                        <span class="feature-tag">Peer Learning</span>
+                        <span class="feature-tag">Practice Games</span>
+                        <span class="feature-tag">Affordable</span>
+                    </div>
+                    <button class="service-btn">Learn More →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Ready to start your chess journey?</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-cards">
+                    <a href="mailto:nagasaikuncha@gmail.com" class="contact-card">
+                        <div class="contact-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+                        <div class="contact-details">
+                            <h3 class="contact-label">Email</h3>
+                            <p class="contact-value">nagasaikuncha@gmail.com</p>
+                        </div>
+                        <div class="contact-arrow">→</div>
+                    </a>
+                    
+                    <a href="tel:+14796575559" class="contact-card">
+                        <div class="contact-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                        <div class="contact-details">
+                            <h3 class="contact-label">Phone</h3>
+                            <p class="contact-value">(479) 657-5559</p>
+                        </div>
+                        <div class="contact-arrow">→</div>
+                    </a>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                        <div class="contact-details">
+                            <h3 class="contact-label">Location</h3>
+                            <p class="contact-value">Bentonville, Arkansas</p>
+                            <p class="contact-sublabel">NWA Chess Academy LLC</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(479) 657-5559">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us about your chess goals..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Send Message</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
